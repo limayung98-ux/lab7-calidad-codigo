@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+target/
+nbproject/private/
+.DS_Store
